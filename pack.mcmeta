@@ -1,0 +1,7 @@
+﻿{
+    "pack": {
+        "description": "Too Thirsty | 太渴",
+		"min_format": [88, 0],
+        "max_format": [101, 1]
+    }
+}

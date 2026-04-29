@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "drink_melon_slice": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:melon_slice"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "too-thirsty:drink_melon_slice"
+  }
+}
